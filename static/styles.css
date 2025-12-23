@@ -1,0 +1,123 @@
+/* Reset & background */
+body {
+    margin: 0;
+    height: 100vh;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    background-size: 400% 400%;
+    animation: gradientMove 15s ease infinite;
+}
+
+/* Card utama */
+.card {
+    background: white;
+    padding: 30px;
+    width: 360px;
+    border-radius: 12px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+    text-align: center;
+    animation: fadeInUp 0.8s ease-out, floatCard 3s ease-in-out infinite;
+}
+
+/* Judul */
+h1 {
+    margin-bottom: 20px;
+    color: #4b3f72;
+    animation: fadeInUp 1s ease-out;
+}
+
+/* Label */
+label {
+    display: block;
+    text-align: left;
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+
+/* Input */
+input {
+    width: 100%;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    margin-bottom: 15px;
+    transition: 0.3s;
+}
+
+input:focus {
+    border-color: #667eea;
+    box-shadow: 0 0 8px rgba(102,126,234,0.5);
+    transform: scale(1.02);
+}
+
+/* Tombol */
+button {
+    width: 100%;
+    padding: 10px;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: 0.3s;
+    animation: pulse 2s infinite;
+}
+
+button:hover {
+    transform: translateY(-3px) scale(1.05);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+}
+
+/* Hasil */
+.result {
+    margin-top: 20px;
+    padding: 12px;
+    background-color: #e6f4ea;
+    color: #1e7e34;
+    font-weight: bold;
+    border-radius: 6px;
+    animation: fadeInUp 0.5s ease-in, highlight 1.5s ease;
+}
+
+/* Animasi fade-in */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Animasi background gradient */
+@keyframes gradientMove {
+    0% {background-position: 0% 50%;}
+    50% {background-position: 100% 50%;}
+    100% {background-position: 0% 50%;}
+}
+
+/* Animasi tombol pulse */
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.03); }
+    100% { transform: scale(1); }
+}
+
+/* Animasi highlight untuk result */
+@keyframes highlight {
+    0% { background-color: #e6f4ea; }
+    50% { background-color: #c8f7d1; }
+    100% { background-color: #e6f4ea; }
+}
+
+/* Animasi floating card */
+@keyframes floatCard {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-8px); }
+}

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Form Input Nama</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+
+<div class="card">
+    <h1>Form Input Nama</h1>
+
+    <form method="POST">
+        <label for="name">Nama</label>
+        <input type="text" id="name" name="name" placeholder="Masukkan nama" required>
+        <button type="submit">Kirim</button>
+    </form>
+
+    {% if hasil %}
+        <div class="result">
+            {{ hasil }}
+        </div>
+    {% endif %}
+</div>
+
+</body>
+</html>
